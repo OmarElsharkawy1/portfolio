@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Omar El Sharkawy | Mobile Developer",
+  title: "Omar El Sharkawy | Flutter Developer",
   description:
-    "Portfolio showcasing mobile and full-stack development work.",
+    "Portfolio showcasing Flutter and mobile development work.",
 };
 
 export default function RootLayout({

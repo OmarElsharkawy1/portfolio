@@ -15,7 +15,7 @@ export default function Hero() {
         transition={{ duration: 0.5 }}
         className="text-sm uppercase tracking-widest text-neutral-400 mb-4"
       >
-        Mobile &amp; Full-Stack Developer
+        Flutter Developer
       </motion.p>
 
       <motion.h1
